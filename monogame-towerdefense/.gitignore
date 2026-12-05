@@ -1,0 +1,23 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# MonoGame Content Pipeline build & temp artifacts
+Content/bin/
+Content/obj/
+Content/.mgstats
+*.mgcontent
+*.mgglo
+
+# Local .NET tool cache (keep .config/dotnet-tools.json tracked)
+.store/
+
+# Environment & IDE cache
+.env
+.vs/
+*.user
+*.suo
+*.binlog
