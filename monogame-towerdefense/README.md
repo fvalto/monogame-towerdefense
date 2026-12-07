@@ -2,7 +2,7 @@
 
 **Tower Defense** is a 2D tower defense game, developed on MonoGame framework using C# at its core
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/FDf9V93q3ng)
 
 # Controls 
 * W: Move up
