@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("monogame-towerdefense")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+394cbda91d32c2b6e0767ddbd591d04ca5309876")]
 [assembly: System.Reflection.AssemblyProductAttribute("monogame-towerdefense")]
 [assembly: System.Reflection.AssemblyTitleAttribute("monogame-towerdefense")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

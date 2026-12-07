@@ -1,14 +1,15 @@
-# Archer Defenses - Overview
+# Tower Defense - Overview
 
-**Archer Defenses** is a 2D tower defense game, developed on MonoGame framework using C# at its core
-
-{Provide a description the game that you wrote. Describe how to play your game.}
-
-{Describe your purpose for writing this software.}
-
-{Provide a link to your YouTube demonstration.  It should be a 4-5 minute demo of the game being played and a walkthrough of the code.}
+**Tower Defense** is a 2D tower defense game, developed on MonoGame framework using C# at its core
 
 [Software Demo Video](http://youtube.link.goes.here)
+
+# Controls 
+* W: Move up
+* S: Move down
+* Space: Attack
+* ESC: Quit game
+
 
 # Development Environment
 
@@ -23,12 +24,19 @@
 
 # Useful Websites
 
-* [MonoGame Tutorials](https://docs.monogame.net/articles/tutorials/)
+* [MonoGame Documentation](https://docs.monogame.net/articles/tutorials/)
 * [MonoGame Youtube Tutorial Series](https://www.youtube.com/watch?v=it_vSf80sSk&list=PLvN4CrYN-8i4MhiXQMajViJoC5udFfNfA)
+* [Add Text to MonoGame](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Draw_Text.html)
+* [Add Sound Effects to MonoGame](https://docs.monogame.net/articles/tutorials/building_2d_games/14_soundeffects_and_music/index.html)
+* [Free Game Assets](https://worldswithoutend.itch.io/)
+* [Free Sound Effects](https://spritepilot.com/free-game-assets/sound-effects)
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
-* Item 1
-* Item 2
-* Item 3
+* Create and scale difficult system
+* Implement level up or upgrade options
+* Add more enemy variety
+* Add more sound effects
+* Add brackground music
+* Create wave system
+* Create purchase or upgrade system
